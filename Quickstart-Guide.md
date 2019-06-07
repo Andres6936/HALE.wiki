@@ -4,7 +4,7 @@ All examples are from the included Campaign - Pale Pass. It is based on the late
 
 On start you are presented with the Main Menu.
 
-Main menu
+![MainMenu](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/MainMenu.jpg)
 
 The Options button will allow you to select your screen resolution and whether to use full screen or windowed mode, select the best choice for your system. Also shown are the Keybindings which some people may prefer to using a mouse, all the functions can be done with a mouse so you do not need to remember the Keybindings.
 
@@ -14,11 +14,11 @@ Having setup your display we are ready to start. It is highly recommended that y
 
 From the Main Menu select Choose Campaign and then click on Pale Pass then Chapter 1. You can read the brief outline of the Chapter and choose Accept. You are returned to the Main Menu with Chapter 1 as the title, as this is your first game load is greyed out so you can only select New Game which takes you to the Select Party screen.
 
-Party selection screen
+![PartySelectionScreen](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/PartySelectionScreen.jpg)
 
 A starting party has been provided or you can create your own party, as this is a quickstart select "The Dogs of War" party and Accept, creating your own party is covered in the [User Manual]. After the introduction scenes you find your part on the road in the countryside, one of your players is highlighted with a hex around him on the map and a blue outline to his character on the right sidebar. At the bottom right of the screen the toggle movement mode should show three people which means your whole party will move as a group when you move the selected member of your party. At times it may be useful to just move one character and clicking the toggle movement mode button changes to just one person allowing you to move just one of the party.
 
-Pale Pass game start
+![PalePassGameStart](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/PalePassGameStart.jpg)
 
 For now stick together and explore. From your experience in the tutorial you should know how to check your parties inventory and their character sheets, it is worthwhile checking who has what abilities,spells and weapons. As you move your party around you will see they always try to line up in the same order as the sidebar lists them, if you want to change their marching order you just have to click and drag their pictures on the sidebar.
 
@@ -38,7 +38,7 @@ In your travels you will meet lots of people of various races, some are hostile 
 
 To talk to people you just need to be somewhere near them and hover the cursor over them, if they show a speech bubble then they will talk to you. When you find the Willow Inn there are a few people to talk to inside.
 
-Willow Inn
+![WillowInn](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/WillowInn.jpg)
 
 ### Secrets
 
@@ -50,7 +50,7 @@ You may also come across things that are locked, if you have a skilled lockpicke
 
 ### Combat
 
-Combat
+![Combat](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/Combat.jpg)
 
 Combat is triggered when any of your party is with sight range of any hostile person or creature. You will know when combat has started as the left sidebar shows you the turn order for everyone involved. Everything is now controlled by action points, the character sheet of each member of the party will show how many action points it takes to use their currently equiped weapon and how many point it costs to move 1 hex. Casting spells and changing weapons all use action points, the right side bar shows how many action points each character has left for this round, actions that you can no longer perform due to a shortage of action points are greyed out. When you have no more actions possible you must end your turn by clicking the big end turn button, bottom right corner, or pressing space, after every combatant has had their turn the next round starts and everyones action points are reset.
 
@@ -66,13 +66,13 @@ There are times when you will get an option to attack a hostile with no action p
 
 Some of your party are skilled in different sorts of spell casting, the spells they know are shown on their quickbar, righy click to find out more about each spell.
 
-Crush spell
+![CrushSpell](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/SpellCrush.jpg)
 
 Spells come in all sorts of types, attack, defence and healing for instance. Defence spells are usually applied to the caster or to another party member, sometimes the spell is cast on the caster but also affects party members nearby. Attack spells usually have a line of sight and a maximum distance limitation, they are usually cast on an enemy or an area near the enemy. Some only affect enemies but some can also affect your own party if they are standing in the wrong place, For healing spell the caster usually has to be standing next to person he wants to heal. As with special abilities if you want to cancel a spell you just need to right click on the caster and select cancel.
 
 ### Merchants
 
-Merchant
+![Merchant](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/Merchant.jpg)
 
 In your travels will come across tradesmen trying to make a living off adventures such as your party. The party member with the best speech skill level will determine how the prices are fixed. When you speak to a merchant and select barter the player inventory and that of the merchants open, you can see how his prices are fixed at the top of his inventory. Right clicking any item in his inventory gives you a chance to buy, or buy multiple if there are more than one, the price is shown and you only need to click to accept the deal. Selling stuff works similarly, the right click on your own inventory allows you to sell or sell multiple. Note that your parties money is shown at the top of your inventory this is not how much this character has. By clicking on each of your party on the right sidebar each can buy and sell. Some merchants also have quest to offer you, you may get a better deal after successfully completing the quest.
 
@@ -82,7 +82,7 @@ You can end the bartering at any time by closing the merchants inventory window.
 
 Before you sell of all the stuff you have collected in your travels you may like to consider if it has a use for you. If you right click on things in your inventory you can get to see the details for the items. As well as having some intrinsic value they can, sometimes, also be used to make things. The details page will show what the item can be used to make. You can also open up the logbook, the book at the bottom right corner if you forgot, there is another tab - recipes. This lists all sorts of things you can make if you have the components.
 
-Crafting
+![Crafting](https://github.com/Andres6936/HALE/blob/master/docs/screenshots/Crafting.jpg)
 
 Actually making things is quite easy, first you need to find a workbench, click it and the crafting window opens. All the recipes are listed and if you have the components and skill you can click the craft button. It does not matter which of you party clicked on the workbench the skill of the best in your party is used to craft the item which appears in the inventory of the active character, not necessarily the one who made it.
 
